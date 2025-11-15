@@ -1,0 +1,55 @@
+body {
+  background: #f3f3f3;
+  font-family: Arial;
+}
+
+.navbar {
+  background: #6a5acd;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  font-size: 23px;
+}
+
+.container {
+  margin: 30px auto;
+  width: 90%;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.table th, .table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.btn-add, .btn-edit, .btn-delete {
+  padding: 8px 15px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  margin-right: 5px;
+  border-radius: 5px;
+}
+
+.btn-add { background: #28a745; }
+.btn-edit { background: #007bff; }
+.btn-delete { background: #dc3545; }
+
+.form-container {
+  width: 40%;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
